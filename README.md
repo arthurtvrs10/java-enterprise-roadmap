@@ -9,6 +9,37 @@ O objetivo é criar sistemas funcionais, bem organizados, testáveis, documentad
 
 ---
 
+
+
+---
+
+## 🟢 Novo aqui? Comece por estes arquivos
+
+Se você está começando do zero ou tem pouca experiência, **não comece abrindo direto os projetos**.
+
+Leia nesta ordem:
+
+1. [`COMECE_AQUI.md`](./COMECE_AQUI.md)
+2. [`docs/INSTALACAO_AMBIENTE.md`](./docs/INSTALACAO_AMBIENTE.md)
+3. [`docs/COMANDOS_ESSENCIAIS.md`](./docs/COMANDOS_ESSENCIAIS.md)
+4. [`docs/GLOSSARIO_TECNICO.md`](./docs/GLOSSARIO_TECNICO.md)
+5. [`docs/COMO_PESQUISAR.md`](./docs/COMO_PESQUISAR.md)
+6. [`docs/COMO_ESTUDAR_CADA_PROJETO.md`](./docs/COMO_ESTUDAR_CADA_PROJETO.md)
+7. [`docs/COMO_IMPLEMENTAR_UM_ENDPOINT.md`](./docs/COMO_IMPLEMENTAR_UM_ENDPOINT.md)
+8. [`docs/PLANO_DE_ESTUDO_90_DIAS.md`](./docs/PLANO_DE_ESTUDO_90_DIAS.md)
+9. [`docs/ERROS_COMUNS.md`](./docs/ERROS_COMUNS.md)
+
+A ideia é que qualquer pessoa consiga entender:
+
+- o que instalar;
+- o que estudar antes;
+- o que pesquisar;
+- como criar o projeto;
+- como dividir as tarefas;
+- como saber se terminou;
+- como documentar o aprendizado.
+
+
 ## 🎯 Objetivo do repositório
 
 Este repositório existe para praticar, projeto por projeto, os conhecimentos exigidos em vagas Full Stack Java, como:
