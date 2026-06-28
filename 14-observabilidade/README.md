@@ -1,0 +1,154 @@
+# 14 — Observabilidade, Logs e Métricas
+
+## Nível
+
+**Pleno**
+
+## Nome do projeto
+
+**Observabilidade, Logs e Métricas**
+
+## Foco principal
+
+Actuator, Micrometer, Prometheus, Grafana, logs estruturados e correlation ID
+
+## Contexto do desafio
+
+Este projeto simula uma demanda real de empresa. A ideia é construir uma solução funcional, organizada, testável e documentada, sem gastar tempo com aparência visual desnecessária.
+
+O foco não é criar uma interface bonita.  
+O foco é aprender os conceitos técnicos usados em aplicações profissionais.
+
+## Objetivo
+
+Deixar os serviços observáveis para encontrar problemas em produção.
+
+## O que será usado
+
+- Java 21
+- Spring Boot Actuator
+- Micrometer
+- Prometheus
+- Grafana
+- Loki/ELK
+- Docker
+
+## O que vou aprender neste projeto
+
+- Health checks
+- Métricas HTTP
+- Métricas de JVM
+- Logs estruturados
+- Correlation ID
+- Dashboards
+- Alertas básicos
+
+## Requisitos funcionais
+
+- [ ] Expor /actuator/health
+- [ ] Expor /actuator/prometheus
+- [ ] Criar dashboard Grafana
+- [ ] Adicionar correlationId por requisição
+- [ ] Centralizar logs
+- [ ] Criar métricas customizadas
+
+## Endpoints esperados
+
+- `GET /actuator/health`
+- `GET /actuator/prometheus`
+
+## Como fazer
+
+1. Adicionar Actuator e Micrometer
+2. Configurar Prometheus
+3. Configurar Grafana
+4. Criar filtro de correlationId
+5. Padronizar logs JSON
+6. Criar dashboard com latência e erros
+7. Simular falhas e observar
+
+## Conceitos avaliados
+
+- Observability
+- Metrics
+- Logging
+- Monitoring
+- Tracing básico
+
+## Organização sugerida
+
+```text
+14-observabilidade/
+├── README.md
+├── backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── Dockerfile
+├── frontend/
+│   ├── src/
+│   └── package.json
+├── docs/
+│   ├── regras-de-negocio.md
+│   ├── endpoints.md
+│   ├── modelo-banco.md
+│   └── decisoes-tecnicas.md
+├── docker-compose.yml
+└── .env.example
+```
+
+## Documentação obrigatória
+
+Na pasta `docs/`, documentar:
+
+- Regras de negócio
+- Casos de borda
+- Modelo de banco de dados
+- Endpoints
+- Decisões técnicas
+- Melhorias futuras
+
+## Como rodar
+
+Quando o projeto for implementado, preencher os comandos reais aqui.
+
+Exemplo:
+
+```bash
+docker compose up -d
+cd backend
+./mvnw spring-boot:run
+```
+
+## Como testar
+
+Quando os testes forem implementados:
+
+```bash
+cd backend
+./mvnw test
+```
+
+## Checklist de entrega
+
+- [ ] Código criado
+- [ ] Banco configurado
+- [ ] Docker Compose funcionando
+- [ ] Endpoints implementados
+- [ ] Validações implementadas
+- [ ] Tratamento de erros implementado
+- [ ] Testes principais criados
+- [ ] README atualizado
+- [ ] Documentação técnica preenchida
+- [ ] Commits organizados
+
+## Melhorias futuras
+
+Depois que a versão básica funcionar, evoluir com:
+
+- Mais testes
+- Observabilidade
+- Logs estruturados
+- Melhor tratamento de erros
+- CI/CD
+- Frontend simples
+- Documentação OpenAPI/Swagger
