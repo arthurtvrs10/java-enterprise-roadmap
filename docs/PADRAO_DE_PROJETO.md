@@ -1,61 +1,53 @@
-# Padrão de projeto
+# Padrão de Projeto
 
-Todos os projetos devem seguir um padrão mínimo de organização.
+Cada projeto deve seguir a mesma organização para facilitar leitura e evolução.
 
-## Estrutura
+## Estrutura mínima
 
-```text
-projeto/
+```txt
+nome-do-projeto/
 ├── README.md
 ├── backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── Dockerfile
 ├── frontend/
+│   └── README.md
 ├── docs/
+│   ├── requisitos.md
+│   ├── regras-de-negocio.md
+│   ├── endpoints.md
+│   ├── modelo-banco.md
+│   ├── casos-de-borda.md
+│   ├── decisoes-tecnicas.md
+│   └── aprendizados.md
+├── postman/
 ├── docker-compose.yml
 └── .env.example
 ```
 
 ## Backend
 
-O backend deve ter separação clara:
+Evite misturar regra de negócio no controller.
 
-```text
-src/main/java/com/roadmap/projeto/
-├── api/
-│   ├── controller/
-│   ├── dto/
-│   └── exception/
-├── domain/
-│   ├── model/
-│   ├── service/
-│   └── repository/
-├── infra/
-│   ├── persistence/
-│   ├── security/
-│   └── config/
-└── Application.java
+Padrão recomendado:
+
+```txt
+controller -> service -> repository -> database
 ```
 
-## README obrigatório de cada projeto
+Use DTOs para entrada e saída.
 
-Cada README deve conter:
+Não exponha entidades diretamente na API.
 
-- Nome do projeto
-- Nível
-- Contexto
-- Objetivo
-- O que será usado
-- O que será aprendido
-- Requisitos funcionais
-- Regras de negócio
-- Endpoints
-- Modelo de dados
+## Documentação obrigatória
+
+Todo projeto precisa explicar:
+
+- O problema
+- A solução
 - Como rodar
 - Como testar
-- Checklist de entrega
-- Melhorias futuras
-
-## Critério de qualidade
-
-Um projeto não deve ser considerado finalizado apenas porque "funciona na minha máquina".
-
-Ele precisa ser entendível, executável, testável e documentado.
+- Quais tecnologias usa
+- Quais regras foram implementadas
+- Quais decisões técnicas foram tomadas

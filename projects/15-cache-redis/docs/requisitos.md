@@ -1,0 +1,3 @@
+# Requisitos — Cache Redis
+
+Documente aqui os requisitos funcionais e não funcionais.

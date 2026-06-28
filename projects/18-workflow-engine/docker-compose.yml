@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: 18_workflow_engine
+      POSTGRES_PASSWORD: roadmap
+      POSTGRES_DB: 18_workflow_engine
+    ports:
+      - "5432:5432"

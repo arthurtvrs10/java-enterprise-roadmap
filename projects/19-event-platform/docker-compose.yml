@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: 19_event_platform
+      POSTGRES_PASSWORD: roadmap
+      POSTGRES_DB: 19_event_platform
+    ports:
+      - "5432:5432"

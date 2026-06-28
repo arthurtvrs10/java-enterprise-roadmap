@@ -1,47 +1,46 @@
-# Git, branches e commits
+# Git e Commits
 
 ## Branches
 
-Usar:
+Use uma branch por entrega:
 
 ```bash
-main
-develop
-feature/numero-nome-projeto
-fix/descricao-do-ajuste
-docs/descricao-da-doc
+feature/01-crm-backend
+feature/02-auth-backend
+feature/web-admin-auth
+feature/06-kafka-orders
+fix/customer-validation
+docs/update-readme
 ```
 
-Exemplos:
+## Commits bons
 
 ```bash
-feature/01-crm-clientes
-feature/02-auth-jwt
-fix/customer-duplicated-cpf
-docs/update-order-readme
+feat(customer): create customer entity and repository
+feat(customer): add customer registration endpoint
+test(customer): add service validation tests
+docs(customer): document business rules
+fix(customer): prevent duplicated cpf registration
 ```
 
-## Commits
-
-Usar padrão:
+## Commits ruins
 
 ```bash
-feat: add customer creation endpoint
-fix: prevent duplicated cpf
-test: add customer service tests
-docs: document crm endpoints
-refactor: extract validation service
-chore: configure docker compose
+teste
+arrumei
+final
+mudanças
+commit
 ```
 
-## Pull Request
+## Padrão recomendado
 
-Mesmo estudando sozinho, abrir PR ajuda a simular ambiente de empresa.
+Use Conventional Commits:
 
-No PR, escrever:
-
-- O que foi feito
-- Por que foi feito
-- Como testar
-- Prints ou exemplos de request
-- O que falta melhorar
+- `feat:` nova funcionalidade
+- `fix:` correção
+- `test:` testes
+- `docs:` documentação
+- `refactor:` refatoração
+- `chore:` manutenção
+- `ci:` pipeline

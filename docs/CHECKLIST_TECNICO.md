@@ -1,54 +1,54 @@
-# Checklist técnico geral
+# Checklist Técnico
 
-Use este checklist antes de considerar qualquer projeto finalizado.
+Use este checklist para cada projeto.
 
-## Código
+## Backend
 
-- [ ] Código separado por responsabilidade
-- [ ] Controller não contém regra de negócio
-- [ ] Service contém regra de negócio
-- [ ] Repository apenas acessa dados
-- [ ] DTOs não expõem entidade diretamente
-- [ ] Exceptions são tratadas globalmente
-- [ ] Nomes de classes e métodos são claros
-
-## API
-
-- [ ] Endpoints seguem padrão REST
-- [ ] Status HTTP corretos
-- [ ] Erros retornam mensagens úteis
-- [ ] Paginação onde necessário
-- [ ] Filtros documentados
-- [ ] Swagger/OpenAPI, se possível
-
-## Banco
-
+- [ ] Camadas Controller, Service, Repository
+- [ ] DTOs de request e response
 - [ ] Entidades bem modeladas
-- [ ] Constraints importantes no banco
-- [ ] Índices quando necessário
-- [ ] Migrations com Flyway/Liquibase, se possível
-- [ ] Não há dados sensíveis expostos
-
-## Testes
-
+- [ ] Validação com Bean Validation
+- [ ] Exception Handler global
+- [ ] Status HTTP corretos
+- [ ] Paginação
+- [ ] Filtros
+- [ ] Logs básicos
 - [ ] Testes unitários
 - [ ] Testes de integração
-- [ ] Testes de erro
-- [ ] Testes de caso de borda
-- [ ] Testes rodam localmente
-- [ ] Testes rodam no CI
+- [ ] Docker Compose
+- [ ] `.env.example`
 
-## Docker
+## Banco de dados
 
-- [ ] Docker Compose sobe as dependências
-- [ ] .env.example existe
-- [ ] README explica como rodar
-- [ ] Não há senha real versionada
+- [ ] Tabelas modeladas
+- [ ] Chaves primárias
+- [ ] Chaves estrangeiras
+- [ ] Constraints únicas
+- [ ] Índices quando necessário
+- [ ] Relacionamentos claros
+- [ ] Migrations com Flyway ou Liquibase
 
-## GitHub
+## Frontend
 
-- [ ] README completo
-- [ ] Commits organizados
-- [ ] Issues ou checklist de tarefas
-- [ ] PRs para revisão própria
-- [ ] Documentação de decisões técnicas
+- [ ] Rotas
+- [ ] Layout simples
+- [ ] Formulários
+- [ ] Validação
+- [ ] Loading
+- [ ] Error state
+- [ ] Empty state
+- [ ] Paginação
+- [ ] Filtros
+- [ ] Autenticação JWT
+- [ ] Rotas protegidas
+
+## Documentação
+
+- [ ] README
+- [ ] Requisitos funcionais
+- [ ] Regras de negócio
+- [ ] Endpoints
+- [ ] Modelo de banco
+- [ ] Casos de borda
+- [ ] Decisões técnicas
+- [ ] Aprendizados

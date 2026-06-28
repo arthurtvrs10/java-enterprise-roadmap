@@ -1,130 +1,353 @@
 # 🚀 Java Enterprise Roadmap — Do Júnior ao Sênior
 
-> Repositório de estudos práticos para aprender Java, Spring Boot, arquitetura, testes, mensageria, microsserviços, observabilidade e práticas usadas em empresas.
+> Roadmap prático de projetos Full Stack Java inspirado em problemas reais de empresas, organizado para desenvolver habilidades exigidas em vagas de Desenvolvedor(a) Full Stack Java.
 
-Este repositório foi pensado para quem é **desenvolvedor júnior** e quer construir experiência prática de verdade, usando projetos que simulam demandas comuns em empresas.
+Este repositório foi criado para estudar engenharia de software aplicada, saindo de projetos simples até arquiteturas distribuídas com microsserviços, Kafka, Redis, testes, CI/CD e observabilidade.
 
-A ideia aqui não é fazer tela bonita.  
-A ideia é aprender engenharia de software construindo sistemas funcionais, documentados, testados e organizados.
+O objetivo **não é criar telas bonitas**.  
+O objetivo é criar sistemas funcionais, bem organizados, testáveis, documentados e próximos do que empresas esperam de um desenvolvedor.
 
 ---
 
 ## 🎯 Objetivo do repositório
 
-Este repositório existe para organizar uma jornada completa de aprendizado em Java e desenvolvimento Full Stack com foco em vagas que exigem:
+Este repositório existe para praticar, projeto por projeto, os conhecimentos exigidos em vagas Full Stack Java, como:
 
-- Java
+- Java moderno
 - Spring Boot
 - APIs REST
-- React ou Angular
-- TypeScript
-- PostgreSQL
-- NoSQL
+- Segurança com JWT
+- Banco de dados relacional
+- Docker
+- Testes automatizados
 - Kafka
 - Microsserviços
-- Arquitetura orientada a eventos
-- Testes automatizados
-- CI/CD
-- Docker
-- Observabilidade
 - Redis
+- Observabilidade
+- CI/CD
+- React com TypeScript
+- Organização de código
+- Documentação técnica
+- Git e Pull Requests
+- Arquitetura limpa
+- DDD
+- Event-driven architecture
+
+---
+
+## 🧠 Filosofia do projeto
+
+Este roadmap não é uma coleção de clones visuais.
+
+Aqui você deve evitar gastar tempo com:
+
+- Layout bonito demais
+- Animações
+- Gradientes
+- Telas premium
+- Componentes visuais desnecessários
+
+Você deve focar em:
+
+- Regra de negócio
+- Modelagem de dados
+- Organização do backend
 - Segurança
-- Boas práticas de engenharia
+- Integração entre sistemas
+- Testes
+- Logs
+- Métricas
+- Documentação
+- Decisões técnicas
+- Evolução progressiva
 
-Ao final dessa jornada, o objetivo é que eu consiga olhar para uma vaga Full Stack Java e identificar que já pratiquei os principais requisitos técnicos em projetos reais.
-
----
-
-## 🧭 Filosofia dos projetos
-
-Cada projeto deve ser feito com foco em:
-
-1. **Funcionalidade antes de beleza**
-2. **Regra de negócio antes de interface**
-3. **Código organizado antes de pressa**
-4. **Testes antes de confiança falsa**
-5. **Documentação antes de esquecer o que foi feito**
-6. **Evolução progressiva antes de tentar fazer tudo de uma vez**
-
-A interface pode ser simples.  
-O backend precisa ser sério.
+Uma tela simples com tabela, formulário, loading, erro e paginação vale muito mais do que um layout bonito sem engenharia.
 
 ---
 
-## 🗂️ Estrutura geral do repositório
+## 🧱 Estrutura do repositório
 
-```text
+```txt
 java-enterprise-roadmap/
 ├── README.md
-├── .gitignore
+├── CHANGELOG.md
 ├── LICENSE
+├── .gitignore
+├── .editorconfig
+├── Makefile
+├── docker-compose.yml
 ├── docs/
 │   ├── ROADMAP_COMPLETO.md
-│   ├── PADRAO_DE_PROJETO.md
 │   ├── ORDEM_DE_ESTUDO.md
+│   ├── PADRAO_DE_PROJETO.md
 │   ├── CHECKLIST_TECNICO.md
 │   ├── GIT_E_COMMITS.md
-│   └── ARQUITETURA_E_DOCUMENTACAO.md
+│   ├── FRONTEND_ESTRATEGIA.md
+│   ├── ARQUITETURA_E_DOCUMENTACAO.md
+│   └── O_QUE_VOU_APRENDER.md
 ├── templates/
 │   ├── README_PROJETO_TEMPLATE.md
 │   ├── PULL_REQUEST_TEMPLATE.md
 │   └── ADR_TEMPLATE.md
-├── 01-crm-clientes/
-│   ├── README.md
-│   ├── backend/
-│   ├── frontend/
-│   ├── docs/
-│   └── docker-compose.yml
-├── 02-auth-jwt/
-│   └── README.md
-├── ...
-└── 20-enterprise-platform/
-    └── README.md
+├── .github/
+│   ├── workflows/
+│   │   ├── backend-ci.yml
+│   │   ├── frontend-ci.yml
+│   │   └── docker-build.yml
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   ├── feature_request.md
+│   │   └── study_task.md
+│   └── pull_request_template.md
+├── scripts/
+│   ├── start-all.sh
+│   ├── stop-all.sh
+│   ├── reset-database.sh
+│   └── run-tests.sh
+├── postman/
+│   └── collections/
+├── diagrams/
+│   ├── architecture/
+│   ├── database/
+│   └── event-flow/
+├── apps/
+│   └── web-admin/
+│       ├── README.md
+│       ├── src/
+│       ├── package.json
+│       └── Dockerfile
+└── projects/
+    ├── 01-crm-clientes/
+    ├── 02-auth-jwt/
+    ├── 03-file-storage/
+    ├── 04-catalogo-produtos/
+    ├── 05-sistema-pedidos/
+    ├── 06-kafka-pedidos/
+    ├── 07-notificacoes/
+    ├── 08-api-gateway-microsservicos/
+    ├── 09-dashboard-operacional/
+    ├── 10-qualidade-testes/
+    ├── 11-marketplace/
+    ├── 12-chat-tempo-real/
+    ├── 13-pagamentos-webhook/
+    ├── 14-observabilidade/
+    ├── 15-cache-redis/
+    ├── 16-saas-multitenant/
+    ├── 17-saga-outbox/
+    ├── 18-workflow-engine/
+    ├── 19-event-platform/
+    └── 20-enterprise-platform/
 ```
-
-Cada projeto terá seu próprio README, sua própria pasta, seus próprios objetivos e sua própria documentação.
 
 ---
 
-## 📌 Organização padrão de cada projeto
+## 🧩 Estratégia do frontend
 
-Cada projeto deve seguir esta estrutura:
+Você **deve fazer frontend**, porque a vaga é Full Stack.  
+Mas você **não precisa fazer um frontend bonito para cada projeto**.
 
-```text
-nome-do-projeto/
-├── README.md
-├── backend/
-│   ├── src/
-│   ├── pom.xml
-│   └── Dockerfile
-├── frontend/
-│   ├── src/
-│   ├── package.json
-│   └── Dockerfile
-├── docs/
-│   ├── regras-de-negocio.md
-│   ├── endpoints.md
-│   ├── modelo-banco.md
-│   ├── arquitetura.md
-│   └── decisoes-tecnicas.md
-├── docker-compose.yml
-└── .env.example
+A estratégia correta é criar um único frontend administrativo:
+
+```txt
+apps/web-admin/
 ```
 
-Nem todo projeto precisa ter frontend no começo.  
-Quando o foco for backend, o frontend pode ser substituído por Swagger, Postman, Insomnia ou uma tela HTML simples.
+Esse painel será usado para consumir os principais projetos:
+
+- Autenticação
+- Clientes
+- Produtos
+- Pedidos
+- Dashboard
+- Marketplace
+- Chat
+- SaaS
+
+O frontend deve provar que você sabe:
+
+- Criar rotas
+- Fazer login
+- Guardar token JWT
+- Proteger rotas
+- Chamar APIs
+- Validar formulários
+- Exibir loading
+- Exibir erro
+- Exibir estado vazio
+- Criar tabelas
+- Criar filtros
+- Criar paginação
+- Criar formulários
+- Usar TypeScript
+- Organizar componentes
+- Testar fluxos básicos
+
+Visual esperado:
+
+```txt
+Header
+Sidebar
+Tabela
+Formulário
+Botão
+Filtro
+Paginação
+Mensagem de sucesso
+Mensagem de erro
+Modal simples
+```
+
+Nada de perder tempo com aparência.
 
 ---
 
-## 🧱 Stack principal
+## 🧭 Ordem recomendada
+
+### Fase 1 — Backend base
+
+1. CRM de Clientes
+2. Autenticação JWT
+3. Storage de Arquivos
+4. Catálogo de Produtos
+5. Sistema de Pedidos
+
+Objetivo: dominar Java, Spring Boot, REST, banco, validação, segurança e transações.
+
+---
+
+### Fase 2 — Frontend administrativo
+
+6. Criar `apps/web-admin`
+7. Tela de login
+8. Rotas protegidas
+9. Tela de clientes
+10. Tela de produtos
+11. Tela de pedidos
+12. Dashboard simples
+
+Objetivo: provar conhecimento Full Stack com React + TypeScript.
+
+---
+
+### Fase 3 — Qualidade e empresa
+
+13. Testes automatizados
+14. CI/CD
+15. Docker Compose
+16. Postman collections
+17. Documentação técnica
+
+Objetivo: começar a trabalhar como em ambiente profissional.
+
+---
+
+### Fase 4 — Arquitetura moderna
+
+18. Kafka
+19. Notificações
+20. API Gateway
+21. Microsserviços
+22. Redis
+23. Observabilidade
+
+Objetivo: aplicar conceitos de vaga sênior de forma progressiva.
+
+---
+
+### Fase 5 — Projetos avançados
+
+24. Marketplace
+25. Chat em tempo real
+26. Pagamentos com webhook
+27. SaaS multiempresa
+28. Saga e Outbox
+29. Workflow Engine
+30. Plataforma final
+
+Objetivo: consolidar arquitetura distribuída e engenharia de software.
+
+---
+
+## 📚 Projetos do roadmap
+
+| Nº | Nível | Projeto | Foco |
+|---:|-------|---------|------|
+| 01 | Júnior | CRM de Clientes | CRUD, REST, JPA, validação |
+| 02 | Júnior | Autenticação JWT | Security, JWT, roles |
+| 03 | Júnior | Storage de Arquivos | Upload, download, segurança |
+| 04 | Júnior | Catálogo de Produtos | Relacionamentos, filtros |
+| 05 | Júnior | Sistema de Pedidos | Transações, estoque, status |
+| 06 | Júnior+ | Kafka Pedidos | Producer, consumer, DLQ |
+| 07 | Júnior+ | Notificações | Eventos, retry, histórico |
+| 08 | Júnior+ | API Gateway | Microsserviços, gateway |
+| 09 | Júnior+ | Dashboard Operacional | SQL, métricas, relatórios |
+| 10 | Júnior+ | Qualidade e Testes | JUnit, Mockito, Testcontainers |
+| 11 | Pleno | Marketplace | DDD, domínio complexo |
+| 12 | Pleno | Chat em Tempo Real | WebSocket, STOMP |
+| 13 | Pleno | Pagamentos com Webhook | Idempotência, integração |
+| 14 | Pleno | Observabilidade | Logs, métricas, Grafana |
+| 15 | Pleno | Cache Redis | Performance, TTL, invalidação |
+| 16 | Sênior | SaaS Multiempresa | Multi-tenancy, RBAC |
+| 17 | Sênior | Saga e Outbox | Consistência eventual |
+| 18 | Sênior | Workflow Engine | Motor de regras |
+| 19 | Sênior | Event Platform | Alta escala, eventos |
+| 20 | Sênior | Enterprise Platform | Arquitetura completa |
+
+---
+
+## ✅ Checklist de qualidade por projeto
+
+Cada projeto deve ter:
+
+- [ ] README próprio
+- [ ] Contexto de negócio
+- [ ] Objetivo
+- [ ] Requisitos funcionais
+- [ ] Requisitos não funcionais
+- [ ] Regras de negócio
+- [ ] Casos de borda
+- [ ] Endpoints documentados
+- [ ] Modelo de banco documentado
+- [ ] Decisões técnicas documentadas
+- [ ] Backend com camadas separadas
+- [ ] DTOs
+- [ ] Validações
+- [ ] Tratamento global de erros
+- [ ] Testes unitários
+- [ ] Testes de integração
+- [ ] Docker Compose
+- [ ] `.env.example`
+- [ ] Collection Postman
+- [ ] `aprendizados.md`
+- [ ] Commits organizados
+
+Projetos com frontend também devem ter:
+
+- [ ] Tela simples
+- [ ] Rotas
+- [ ] Formulários
+- [ ] Validação
+- [ ] Loading
+- [ ] Error state
+- [ ] Empty state
+- [ ] Paginação
+- [ ] Filtros
+- [ ] Consumo de API
+- [ ] Autenticação JWT
+- [ ] Rotas protegidas
+- [ ] Teste E2E básico
+
+---
+
+## 🧪 Stack principal
 
 ### Backend
 
 - Java 21
 - Spring Boot
 - Spring Web
-- Spring Data JPA
 - Spring Security
+- Spring Data JPA
 - Spring Validation
 - Spring Cloud Gateway
 - Spring Boot Actuator
@@ -133,355 +356,147 @@ Quando o foco for backend, o frontend pode ser substituído por Swagger, Postman
 
 - React
 - TypeScript
-- HTML5
-- CSS3
-- JavaScript ES6+
+- Vite
+- React Router
+- TanStack Query
+- React Hook Form
+- Zod
+- Axios ou Fetch
+- CSS simples
+- Vitest
+- Cypress
 
-### Banco de Dados
+### Banco e infraestrutura
 
 - PostgreSQL
-- MongoDB, quando fizer sentido
-- Redis para cache e rate limit
-
-### Mensageria
-
+- Redis
 - Apache Kafka
+- Docker
+- Docker Compose
 
 ### Testes
 
-- JUnit 5
+- JUnit
 - Mockito
 - MockMvc
 - Testcontainers
-- Cypress ou Playwright no frontend
-
-### DevOps
-
-- Docker
-- Docker Compose
-- GitHub Actions
-- CI/CD
-- Kubernetes opcional nos projetos finais
+- Vitest
+- Cypress
 
 ### Observabilidade
 
 - Prometheus
 - Grafana
-- Loki ou ELK
-- Logs estruturados
+- ELK ou Loki
+- Micrometer
 - Correlation ID
-- Health checks
+
+### CI/CD
+
+- GitHub Actions
+- Build
+- Testes
+- Docker build
 
 ---
 
-## 🧠 O que vou aprender com esse roadmap
+## 🧠 O que este repositório demonstra para recrutadores
 
-### Java
+Este repositório demonstra que você praticou:
 
-- Sintaxe básica
-- Variáveis e tipos
-- Controle de fluxo
-- Classes e objetos
-- Encapsulamento
-- Herança
-- Polimorfismo
-- Interfaces
-- Classes abstratas
-- Enums
-- Records
-- Exceptions
-- Collections
-- Generics
-- Lambdas
-- Streams
-- Optional
-- Java Time API
-- IO e NIO
-- Threads
-- CompletableFuture
-- ExecutorService
-- JVM, heap, stack e garbage collector
-
-### Spring Boot
-
-- Controllers
-- Services
-- Repositories
-- DTOs
-- Entities
-- Dependency Injection
-- Bean Validation
-- Exception Handler
-- REST APIs
-- Paginação
-- Upload e download
-- Profiles
-- Configurações
-- Actuator
-- Cache
-- Scheduling
-- Async
-
-### Segurança
-
-- Autenticação
-- Autorização
-- JWT
-- Roles
-- Permissions
-- Spring Security
-- Password Encoder
-- Filtros de segurança
-- HTTP 401 e 403
-- Proteção de arquivos
-- Proteção de rotas
-
-### Banco de Dados
-
-- Modelagem relacional
-- Primary key
-- Foreign key
-- Constraints
-- Índices
-- Relacionamentos
-- Transactions
-- JPQL
-- SQL nativo
-- Specifications
-- Migrações com Flyway ou Liquibase
-- Consistência de dados
-
-### Microsserviços
-
-- Separação por domínio
-- Banco por serviço
-- API Gateway
-- Comunicação HTTP
-- Comunicação por eventos
-- Kafka
-- Retry
-- DLQ
-- Saga Pattern
-- Outbox Pattern
-- Idempotência
-- Consistência eventual
-
-### Testes
-
-- Testes unitários
-- Testes de integração
-- Testes de API
-- Mocks
-- Testcontainers
-- Testes de regras de negócio
-- Testes de segurança
-- Testes no pipeline
-
-### Arquitetura
-
-- MVC
-- Camadas
-- Clean Architecture
-- Hexagonal Architecture
-- DDD básico
-- Design Patterns
-- SOLID
-- Event-driven architecture
-- Arquitetura distribuída
-
-### Engenharia de Software
-
-- Git
-- GitHub
-- Branches
-- Pull Requests
-- Code Review
-- Issues
-- Milestones
+- Desenvolvimento backend com Java e Spring Boot
+- Desenvolvimento frontend com React e TypeScript
+- Integração frontend-backend
+- Autenticação e autorização
+- Modelagem de banco
+- Testes automatizados
+- Dockerização
+- Git e versionamento
 - CI/CD
+- Microsserviços
+- Mensageria com Kafka
+- Cache com Redis
+- Logs e métricas
 - Documentação técnica
-- ADRs
-- Scrum
-- Kanban
+- Arquitetura de software
+- Evolução de projeto real
 
 ---
 
-## 🧩 Lista dos projetos
-
-| Nº | Nível | Projeto | Foco principal |
-|---:|---|---|---|
-| 01 | Júnior | [CRM de Clientes](./01-crm-clientes) | CRUD profissional, validação, paginação, DTOs, exceções e PostgreSQL |
-| 02 | Júnior | [Autenticação e Autorização JWT](./02-auth-jwt) | Spring Security, JWT, roles, senhas criptografadas e rotas protegidas |
-| 03 | Júnior | [Storage de Arquivos](./03-file-storage) | Upload/download seguro, metadados, validação de arquivos e segurança |
-| 04 | Júnior | [Catálogo de Produtos](./04-catalogo-produtos) | Modelagem relacional, filtros, categorias, estoque e preço |
-| 05 | Júnior | [Sistema de Pedidos](./05-sistema-pedidos) | Transações, itens de pedido, cálculo de total, fluxo de status e baixa de estoque |
-| 06 | Júnior+ | [Processamento de Pedidos com Kafka](./06-kafka-pedidos) | Producer, Consumer, eventos, retry, DLQ e idempotência básica |
-| 07 | Júnior+ | [Serviço de Notificações](./07-notificacoes) | Comunicação assíncrona, histórico, envio simulado, retries e desacoplamento |
-| 08 | Júnior+ | [API Gateway e Microsserviços](./08-api-gateway-microsservicos) | Separação de serviços, gateway, autenticação centralizada e comunicação interna |
-| 09 | Júnior+ | [Dashboard Operacional](./09-dashboard-operacional) | SQL, métricas de negócio, agregações e performance de consulta |
-| 10 | Júnior+ | [Qualidade e Testes Automatizados](./10-qualidade-testes) | JUnit, Mockito, MockMvc, Testcontainers, testes de API e CI |
-| 11 | Pleno | [Marketplace](./11-marketplace) | Domínio mais complexo, compradores, vendedores, avaliações, vendas e DDD básico |
-| 12 | Pleno | [Chat em Tempo Real](./12-chat-tempo-real) | WebSocket, STOMP, mensagens persistidas, usuário online/offline |
-| 13 | Pleno | [Pagamentos com Webhook](./13-pagamentos-webhook) | Integração externa, webhooks, idempotência, estados de pagamento |
-| 14 | Pleno | [Observabilidade, Logs e Métricas](./14-observabilidade) | Actuator, Micrometer, Prometheus, Grafana, logs estruturados e correlation ID |
-| 15 | Pleno | [Cache com Redis](./15-cache-redis) | Cache aside, TTL, invalidação, fallback e performance |
-| 16 | Sênior | [SaaS Multiempresa](./16-saas-multitenant) | Multi-tenancy, isolamento de dados, planos, permissões e limites por empresa |
-| 17 | Sênior | [Pedidos Distribuídos com Saga e Outbox](./17-saga-outbox) | Consistência eventual, compensação, outbox, saga e idempotência em microsserviços |
-| 18 | Sênior | [Motor de Workflow e Regras](./18-workflow-engine) | Regras dinâmicas, versionamento, execução, auditoria e padrões Strategy/Chain |
-| 19 | Sênior | [Plataforma de Processamento de Eventos](./19-event-platform) | Alta escala, ingestão de eventos, rate limit, Kafka, workers e observabilidade |
-| 20 | Sênior | [Plataforma Comercial Global](./20-enterprise-platform) | Arquitetura completa com gateway, auth, domínio, Kafka, Redis, CI/CD e observabilidade |
-
----
-
-## 🚦 Ordem recomendada de execução
-
-Não pule direto para Kafka, microsserviços ou SaaS.
-
-A ordem correta é:
-
-1. Primeiro dominar API REST e banco.
-2. Depois autenticação e segurança.
-3. Depois regras de negócio mais complexas.
-4. Depois testes.
-5. Depois Kafka e arquitetura distribuída.
-6. Depois observabilidade, cache e performance.
-7. Por último, projetos sênior.
-
----
-
-## ✅ Definition of Done geral
-
-Um projeto só será considerado finalizado quando tiver:
-
-- README completo
-- Como rodar localmente
-- Docker Compose funcionando
-- Banco configurado
-- Endpoints documentados
-- Regras de negócio documentadas
-- Tratamento de erros
-- Validações
-- Testes principais
-- Commits organizados
-- Código separado por responsabilidade
-- Documentação das decisões técnicas
-
----
-
-## 🧪 Padrão mínimo de testes
-
-Cada projeto deve ter pelo menos:
-
-- Testes de service
-- Testes de controller
-- Testes de repository quando necessário
-- Testes para regras de negócio
-- Testes para casos de erro
-- Testes para casos de borda
-
-Não basta testar apenas o caminho feliz.
-
----
-
-## 🧾 Padrão de commits
-
-Usar commits pequenos e claros:
+## 🚀 Como começar
 
 ```bash
-feat: add customer creation endpoint
-fix: prevent duplicated cpf
-test: add tests for customer validation
-docs: update crm readme
-refactor: move validation to service layer
-chore: add docker compose
+git clone https://github.com/SEU_USUARIO/java-enterprise-roadmap.git
+cd java-enterprise-roadmap
+```
+
+Para iniciar a infraestrutura base:
+
+```bash
+make start
+```
+
+Para rodar testes:
+
+```bash
+make test
+```
+
+Para parar os containers:
+
+```bash
+make stop
 ```
 
 ---
 
-## 🌱 Branches sugeridas
+## 🌱 Estratégia de branches
+
+Use uma branch por entrega:
 
 ```bash
-main
-develop
-feature/01-crm-clientes
-feature/02-auth-jwt
-feature/03-file-storage
+git checkout -b feature/01-crm-backend
+git checkout -b feature/02-auth-backend
+git checkout -b feature/web-admin-auth
+git checkout -b feature/06-kafka-orders
 ```
 
-Para cada projeto, criar uma branch específica.
+Commits bons:
 
----
+```bash
+feat(customer): create customer entity and repository
+feat(customer): add customer registration endpoint
+test(customer): add service validation tests
+docs(customer): document business rules
+```
 
-## 📚 Como estudar cada projeto
+Evite:
 
-Para cada desafio:
-
-1. Ler o README do projeto.
-2. Criar o modelo do domínio.
-3. Escrever as entidades.
-4. Criar migrations do banco.
-5. Criar DTOs.
-6. Criar repositories.
-7. Criar services.
-8. Criar controllers.
-9. Criar tratamento de erros.
-10. Criar testes.
-11. Rodar com Docker.
-12. Documentar endpoints.
-13. Fazer commits pequenos.
-14. Abrir Pull Request para você mesmo revisar.
-15. Escrever o que aprendeu.
-
----
-
-## 🧠 Como usar este repositório no currículo
-
-Este repositório pode ser apresentado como:
-
-> Roadmap prático de engenharia de software com Java e Spring Boot, contendo projetos progressivos de API REST, autenticação, mensageria com Kafka, microsserviços, observabilidade, cache, testes automatizados e arquitetura distribuída.
-
-Ele mostra evolução técnica e capacidade de aprender conceitos de vaga na prática.
-
----
-
-## 📌 Status
-
-- [ ] 01 — CRM de Clientes
-- [ ] 02 — Autenticação JWT
-- [ ] 03 — Storage de Arquivos
-- [ ] 04 — Catálogo de Produtos
-- [ ] 05 — Sistema de Pedidos
-- [ ] 06 — Kafka Pedidos
-- [ ] 07 — Notificações
-- [ ] 08 — API Gateway e Microsserviços
-- [ ] 09 — Dashboard Operacional
-- [ ] 10 — Qualidade e Testes
-- [ ] 11 — Marketplace
-- [ ] 12 — Chat em Tempo Real
-- [ ] 13 — Pagamentos com Webhook
-- [ ] 14 — Observabilidade
-- [ ] 15 — Cache Redis
-- [ ] 16 — SaaS Multiempresa
-- [ ] 17 — Saga e Outbox
-- [ ] 18 — Workflow Engine
-- [ ] 19 — Event Platform
-- [ ] 20 — Enterprise Platform
+```bash
+git commit -m "teste"
+git commit -m "arrumei"
+git commit -m "final"
+```
 
 ---
 
 ## 🏁 Resultado esperado
 
-Ao concluir este roadmap, eu terei um portfólio que demonstra:
+Ao concluir este roadmap, você terá um portfólio técnico que mostra evolução real:
 
-- Capacidade de criar APIs reais
-- Domínio de Java e Spring Boot
-- Conhecimento de banco de dados
-- Segurança com JWT
-- Testes automatizados
-- Docker e ambiente local
-- Kafka e arquitetura orientada a eventos
-- Microsserviços
-- Observabilidade
-- Cache
-- Arquitetura de sistemas
-- Organização profissional no GitHub
+1. CRUD com regras de negócio
+2. Autenticação e segurança
+3. Upload de arquivos
+4. Produtos e pedidos
+5. Frontend funcional
+6. Testes automatizados
+7. Kafka
+8. Microsserviços
+9. Redis
+10. Observabilidade
+11. Arquitetura distribuída
+12. Plataforma completa
+
+Este repositório deve contar uma história:
+
+> Comecei com sistemas simples, evoluí para aplicações Full Stack e depois implementei conceitos usados em empresas com arquitetura moderna.

@@ -6,71 +6,51 @@ Júnior / Júnior+ / Pleno / Sênior
 
 ## Contexto
 
-Explique o problema de negócio que o projeto resolve.
+Explique o problema de negócio.
 
 ## Objetivo
 
-Explique o resultado esperado.
+Explique o que o sistema deve resolver.
 
-## O que será usado
+## Tecnologias
 
 - Java
 - Spring Boot
 - PostgreSQL
 - Docker
-- Testes
-- Outras tecnologias específicas
 
-## O que vou aprender
+## Requisitos Funcionais
 
-Liste os conceitos técnicos que este projeto ensina.
+- [ ] Requisito 1
+- [ ] Requisito 2
+- [ ] Requisito 3
 
-## Requisitos funcionais
-
-- [ ] Funcionalidade 1
-- [ ] Funcionalidade 2
-- [ ] Funcionalidade 3
-
-## Regras de negócio
+## Regras de Negócio
 
 - Regra 1
 - Regra 2
-- Regra 3
-
-## Casos de borda
-
-- Caso 1
-- Caso 2
-- Caso 3
 
 ## Endpoints
 
-| Método | Rota | Descrição |
-|---|---|---|
-| POST | /exemplo | Criar recurso |
-| GET | /exemplo/{id} | Buscar recurso |
-
-## Modelo de dados
-
-Descrever tabelas, campos e relacionamentos.
+| Método | Endpoint | Descrição |
+|--------|----------|-----------|
+| GET | `/api` | Exemplo |
 
 ## Como fazer
 
-1. Modelar domínio
-2. Criar banco
-3. Criar entidades
-4. Criar DTOs
-5. Criar services
-6. Criar controllers
-7. Criar testes
-8. Criar Docker Compose
-9. Documentar
+1. Modelar entidades
+2. Criar DTOs
+3. Criar repositories
+4. Criar services
+5. Criar controllers
+6. Criar testes
+7. Documentar endpoints
+8. Rodar com Docker
 
 ## Como rodar
 
 ```bash
 docker compose up -d
-cd backend
 ./mvnw spring-boot:run
 ```
 
@@ -80,18 +60,10 @@ cd backend
 ./mvnw test
 ```
 
-## Checklist de entrega
+## Checklist
 
-- [ ] API funcionando
-- [ ] Banco funcionando
-- [ ] Docker funcionando
+- [ ] Backend implementado
 - [ ] Testes criados
-- [ ] README preenchido
-- [ ] Regras documentadas
-- [ ] Casos de erro tratados
-
-## Melhorias futuras
-
-- Melhor melhoria 1
-- Melhor melhoria 2
-- Melhor melhoria 3
+- [ ] Docker configurado
+- [ ] README atualizado
+- [ ] Aprendizados documentados

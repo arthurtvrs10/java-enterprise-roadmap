@@ -1,30 +1,37 @@
-# Arquitetura e documentação
+# Arquitetura e Documentação
 
-## Documentos recomendados por projeto
+## Diagramas
 
-Cada projeto pode ter:
+Use Mermaid para criar diagramas simples.
 
-```text
-docs/
-├── arquitetura.md
-├── regras-de-negocio.md
-├── endpoints.md
-├── modelo-banco.md
-├── fluxo-principal.md
-├── casos-de-borda.md
-└── decisoes-tecnicas.md
+Exemplo de arquitetura:
+
+```mermaid
+flowchart LR
+    Frontend --> Gateway
+    Gateway --> AuthService
+    Gateway --> CustomerService
+    Gateway --> ProductService
+    Gateway --> OrderService
+    OrderService --> Kafka
+    Kafka --> NotificationService
+    CustomerService --> PostgreSQL
+    ProductService --> PostgreSQL
+    OrderService --> PostgreSQL
 ```
 
-## ADRs
+## ADR
 
 ADR significa Architecture Decision Record.
 
-Use ADR para registrar decisões importantes, por exemplo:
+Use ADR para explicar decisões importantes.
 
-- Por que usar PostgreSQL?
-- Por que usar Kafka?
-- Por que separar serviço de pagamentos?
-- Por que usar Redis para cache?
-- Por que usar JWT?
+Exemplo:
 
-Isso mostra maturidade técnica no GitHub.
+- Por que escolhi PostgreSQL?
+- Por que usei JWT?
+- Por que usei Kafka?
+- Por que criei um frontend centralizado?
+- Por que usei Redis?
+
+Cada decisão deve ficar documentada em `docs/decisoes-tecnicas.md`.

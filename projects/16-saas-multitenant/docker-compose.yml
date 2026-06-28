@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: 16_saas_multitenant
+      POSTGRES_PASSWORD: roadmap
+      POSTGRES_DB: 16_saas_multitenant
+    ports:
+      - "5432:5432"

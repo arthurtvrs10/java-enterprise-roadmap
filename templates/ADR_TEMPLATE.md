@@ -1,23 +1,17 @@
-# ADR — Título da decisão
+# ADR: Título da decisão
 
 ## Status
 
-Proposto / Aceito / Substituído
+Proposta / Aceita / Rejeitada
 
 ## Contexto
 
-Qual problema precisava ser resolvido?
+Qual problema levou a esta decisão?
 
 ## Decisão
 
-Qual decisão técnica foi tomada?
+Qual decisão foi tomada?
 
-## Consequências positivas
+## Consequências
 
-- Ponto positivo 1
-- Ponto positivo 2
-
-## Consequências negativas
-
-- Trade-off 1
-- Trade-off 2
+Quais impactos positivos e negativos essa decisão gera?

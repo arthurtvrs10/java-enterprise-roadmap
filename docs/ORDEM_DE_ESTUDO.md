@@ -1,6 +1,8 @@
-# Ordem de estudo recomendada
+# Ordem de Estudo Recomendada
 
-## Fase 1 — Base sólida de backend
+A ordem abaixo foi pensada para evitar que você pule fundamentos importantes.
+
+## Fase 1 — Base Backend
 
 1. CRM de Clientes
 2. Autenticação JWT
@@ -8,34 +10,67 @@
 4. Catálogo de Produtos
 5. Sistema de Pedidos
 
-Objetivo: dominar REST, banco, validação, segurança e regras de negócio.
+Nesta fase você aprende:
 
-## Fase 2 — Profissionalização
+- Java aplicado
+- REST
+- DTOs
+- Validações
+- Exceptions
+- JPA
+- PostgreSQL
+- Transações
+- Segurança básica
 
-6. Kafka Pedidos
-7. Serviço de Notificações
-8. API Gateway e Microsserviços
-9. Dashboard Operacional
-10. Qualidade e Testes
+## Fase 2 — Frontend Full Stack
 
-Objetivo: começar a pensar como empresa, com eventos, testes, gateway e relatórios.
+Depois do backend base, crie o `apps/web-admin`.
 
-## Fase 3 — Nível Pleno
+Funcionalidades iniciais:
 
-11. Marketplace
-12. Chat em Tempo Real
-13. Pagamentos com Webhook
-14. Observabilidade
-15. Cache com Redis
+- Login
+- Logout
+- Rotas protegidas
+- Tela de clientes
+- Tela de produtos
+- Tela de pedidos
+- Dashboard simples
 
-Objetivo: trabalhar problemas mais complexos, integrações, tempo real, performance e produção.
+Nesta fase você aprende:
 
-## Fase 4 — Nível Sênior
+- React
+- TypeScript
+- Rotas
+- Formulários
+- Estado
+- Consumo de API
+- Autenticação no frontend
+- Tratamento de loading e erro
 
-16. SaaS Multiempresa
-17. Saga e Outbox
-18. Workflow Engine
-19. Event Platform
-20. Enterprise Platform
+## Fase 3 — Qualidade
 
-Objetivo: praticar arquitetura distribuída, consistência eventual, multi-tenancy e plataforma completa.
+1. Testes
+2. CI/CD
+3. Docker
+4. Postman
+5. Documentação
+
+Nesta fase você aprende a tornar o projeto mais profissional.
+
+## Fase 4 — Arquitetura
+
+1. Kafka
+2. Notificações
+3. API Gateway
+4. Redis
+5. Observabilidade
+
+## Fase 5 — Avançado
+
+1. Marketplace
+2. Chat
+3. Pagamentos
+4. SaaS
+5. Saga e Outbox
+6. Workflow
+7. Plataforma final

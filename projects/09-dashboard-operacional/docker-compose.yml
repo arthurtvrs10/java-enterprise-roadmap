@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: 09_dashboard_operaci
+      POSTGRES_PASSWORD: roadmap
+      POSTGRES_DB: 09_dashboard_operaci
+    ports:
+      - "5432:5432"

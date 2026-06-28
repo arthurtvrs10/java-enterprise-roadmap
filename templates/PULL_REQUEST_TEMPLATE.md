@@ -2,20 +2,21 @@
 
 ## O que foi feito?
 
-Descreva as alterações.
+Descreva a entrega.
 
-## Por que foi feito?
+## Tipo de mudança
 
-Explique o problema resolvido.
-
-## Como testar?
-
-Liste os comandos ou passos.
+- [ ] Feature
+- [ ] Fix
+- [ ] Test
+- [ ] Docs
+- [ ] Refactor
+- [ ] CI
 
 ## Checklist
 
-- [ ] Código compilando
-- [ ] Testes passando
+- [ ] Código compila
+- [ ] Testes passam
 - [ ] README atualizado
-- [ ] Docker funcionando
-- [ ] Sem dados sensíveis
+- [ ] Documentação atualizada
+- [ ] Não há dados sensíveis
