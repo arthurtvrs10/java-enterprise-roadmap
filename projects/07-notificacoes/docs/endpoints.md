@@ -1,5 +1,0 @@
-# Endpoints — Notificações
-
-| Método | Endpoint | Descrição |
-|--------|----------|-----------|
-| GET | `/health` | Verifica status da aplicação |

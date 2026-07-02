@@ -7,11 +7,7 @@ stop:
 logs:
 	docker compose logs -f
 
-test:
-	@echo "Execute os testes dentro de cada projeto específico."
-	@echo "Exemplo: cd projects/01-crm-clientes/backend && ./mvnw test"
-
-reset-db:
+reset:
 	docker compose down -v
 	docker compose up -d
 

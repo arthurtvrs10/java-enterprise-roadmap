@@ -1,9 +1,0 @@
-services:
-  postgres:
-    image: postgres:16
-    environment:
-      POSTGRES_USER: 02_auth_jwt
-      POSTGRES_PASSWORD: roadmap
-      POSTGRES_DB: 02_auth_jwt
-    ports:
-      - "5432:5432"

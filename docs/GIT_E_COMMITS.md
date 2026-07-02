@@ -2,45 +2,19 @@
 
 ## Branches
 
-Use uma branch por entrega:
-
 ```bash
-feature/01-crm-backend
-feature/02-auth-backend
-feature/web-admin-auth
-feature/06-kafka-orders
-fix/customer-validation
-docs/update-readme
+feature/java-01-crm
+feature/node-01-crm
+feature/web-admin-login
+fix/java-auth-validation
+docs/update-roadmap
 ```
 
 ## Commits bons
 
 ```bash
-feat(customer): create customer entity and repository
-feat(customer): add customer registration endpoint
-test(customer): add service validation tests
-docs(customer): document business rules
-fix(customer): prevent duplicated cpf registration
+feat(java-customers): add customer creation endpoint
+feat(node-auth): add jwt login
+test(java-orders): add order service tests
+docs(node-crm): document business rules
 ```
-
-## Commits ruins
-
-```bash
-teste
-arrumei
-final
-mudanças
-commit
-```
-
-## Padrão recomendado
-
-Use Conventional Commits:
-
-- `feat:` nova funcionalidade
-- `fix:` correção
-- `test:` testes
-- `docs:` documentação
-- `refactor:` refatoração
-- `chore:` manutenção
-- `ci:` pipeline

@@ -1,4 +1,4 @@
-# ADR: Título da decisão
+# ADR: Título
 
 ## Status
 
@@ -6,7 +6,7 @@ Proposta / Aceita / Rejeitada
 
 ## Contexto
 
-Qual problema levou a esta decisão?
+Qual problema levou à decisão?
 
 ## Decisão
 
@@ -14,4 +14,4 @@ Qual decisão foi tomada?
 
 ## Consequências
 
-Quais impactos positivos e negativos essa decisão gera?
+Impactos positivos e negativos.

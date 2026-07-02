@@ -1,9 +1,0 @@
-services:
-  postgres:
-    image: postgres:16
-    environment:
-      POSTGRES_USER: 07_notificacoes
-      POSTGRES_PASSWORD: roadmap
-      POSTGRES_DB: 07_notificacoes
-    ports:
-      - "5432:5432"

@@ -1,11 +1,6 @@
-# Web Admin
+# Web Admin Compartilhado
 
-## Objetivo
-
-Frontend administrativo centralizado para consumir os principais serviços do roadmap.
-
-Este frontend não precisa ser bonito.  
-Ele precisa ser funcional e demonstrar conhecimento Full Stack.
+Frontend único para consumir APIs das trilhas Java ou Node/NestJS.
 
 ## Stack
 
@@ -16,32 +11,23 @@ Ele precisa ser funcional e demonstrar conhecimento Full Stack.
 - TanStack Query
 - React Hook Form
 - Zod
-- Axios ou Fetch
-- Vitest
-- Cypress
 
-## Telas planejadas
+## Variável de ambiente
+
+```txt
+VITE_API_URL=http://localhost:8080
+```
+
+ou
+
+```txt
+VITE_API_URL=http://localhost:3000
+```
+
+## Telas
 
 - Login
 - Dashboard
 - Clientes
 - Produtos
 - Pedidos
-- Marketplace
-- Chat
-- SaaS Admin
-
-## O que este frontend deve demonstrar
-
-- Consumo de API
-- Autenticação JWT
-- Rotas protegidas
-- Formulários
-- Validação
-- Tabelas
-- Paginação
-- Filtros
-- Loading
-- Error state
-- Empty state
-- Organização de componentes

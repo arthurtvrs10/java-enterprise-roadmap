@@ -1,7 +1,7 @@
 services:
   postgres:
     image: postgres:16
-    container_name: roadmap-postgres
+    container_name: enterprise-roadmap-postgres
     environment:
       POSTGRES_USER: roadmap
       POSTGRES_PASSWORD: roadmap
@@ -9,23 +9,23 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - roadmap_postgres_data:/var/lib/postgresql/data
+      - enterprise_roadmap_pg:/var/lib/postgresql/data
 
   redis:
     image: redis:7
-    container_name: roadmap-redis
+    container_name: enterprise-roadmap-redis
     ports:
       - "6379:6379"
 
   zookeeper:
     image: confluentinc/cp-zookeeper:7.6.0
-    container_name: roadmap-zookeeper
+    container_name: enterprise-roadmap-zookeeper
     environment:
       ZOOKEEPER_CLIENT_PORT: 2181
 
   kafka:
     image: confluentinc/cp-kafka:7.6.0
-    container_name: roadmap-kafka
+    container_name: enterprise-roadmap-kafka
     depends_on:
       - zookeeper
     ports:
@@ -37,4 +37,4 @@ services:
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
 
 volumes:
-  roadmap_postgres_data:
+  enterprise_roadmap_pg:

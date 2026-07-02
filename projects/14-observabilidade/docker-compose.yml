@@ -1,9 +1,0 @@
-services:
-  postgres:
-    image: postgres:16
-    environment:
-      POSTGRES_USER: 14_observabilidade
-      POSTGRES_PASSWORD: roadmap
-      POSTGRES_DB: 14_observabilidade
-    ports:
-      - "5432:5432"

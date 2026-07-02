@@ -5,8 +5,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "test": "vitest",
-    "e2e": "cypress open"
+    "test": "vitest"
   },
   "dependencies": {},
   "devDependencies": {}

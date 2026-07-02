@@ -1,9 +1,0 @@
-services:
-  postgres:
-    image: postgres:16
-    environment:
-      POSTGRES_USER: 15_cache_redis
-      POSTGRES_PASSWORD: roadmap
-      POSTGRES_DB: 15_cache_redis
-    ports:
-      - "5432:5432"

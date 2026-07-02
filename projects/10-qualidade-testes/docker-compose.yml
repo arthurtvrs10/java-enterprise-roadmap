@@ -1,9 +1,0 @@
-services:
-  postgres:
-    image: postgres:16
-    environment:
-      POSTGRES_USER: 10_qualidade_testes
-      POSTGRES_PASSWORD: roadmap
-      POSTGRES_DB: 10_qualidade_testes
-    ports:
-      - "5432:5432"
