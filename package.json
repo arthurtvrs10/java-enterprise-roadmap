@@ -1,0 +1,15 @@
+{
+  "name": "fullstack-enterprise-roadmap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Roadmap Full Stack prático para evoluir do Júnior ao Sênior com projetos reais em Java, Spring Boot, Node.js e NestJS.",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "site:dev": "npm --workspace apps/roadmap-site run dev",
+    "site:build": "npm --workspace apps/roadmap-site run build",
+    "site:start": "npm --workspace apps/roadmap-site run start",
+    "web-admin:dev": "npm --workspace apps/web-admin run dev"
+  }
+}

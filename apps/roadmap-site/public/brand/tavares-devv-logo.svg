@@ -1,0 +1,24 @@
+<svg width="920" height="180" viewBox="0 0 920 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="920" height="180" rx="32" fill="#050509"/>
+  <g transform="translate(54 42)">
+    <rect width="96" height="96" rx="24" fill="#0A0A0F" stroke="white" stroke-opacity="0.12"/>
+    <path d="M63 16 81 26v20l-12 8V34l-12-8 6-10Z" fill="url(#g)"/>
+    <path d="M33 80 15 70V50l12-8v20l12 8-6 10Z" fill="url(#g)"/>
+    <path d="M29 31 48 19l19 12-9 6-10-6-10 6v12l-9 6V31Z" fill="url(#g)"/>
+    <path d="M67 65 48 77 29 65l9-6 10 6 10-6V47l9-6v24Z" fill="url(#g)"/>
+    <path d="M48 31v15M48 53v15M33 48h30" stroke="#F5F3FF" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="48" cy="31" r="4" fill="#C4B5FF"/>
+    <circle cx="33" cy="48" r="4" fill="#FF4DDA"/>
+    <circle cx="63" cy="48" r="4" fill="#3AA5FF"/>
+    <circle cx="48" cy="68" r="4" fill="#7B5CFF"/>
+  </g>
+  <text x="180" y="80" fill="white" font-size="42" font-family="Inter, Arial, sans-serif" font-weight="600">Tavares Devv</text>
+  <text x="182" y="118" fill="#C4B5FF" font-size="16" letter-spacing="7" font-family="Inter, Arial, sans-serif">FULL STACK ENTERPRISE ROADMAP</text>
+  <defs>
+    <linearGradient id="g" x1="15" y1="16" x2="81" y2="80">
+      <stop stop-color="#FF4DDA"/>
+      <stop offset="0.45" stop-color="#7B5CFF"/>
+      <stop offset="1" stop-color="#3AA5FF"/>
+    </linearGradient>
+  </defs>
+</svg>

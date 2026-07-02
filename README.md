@@ -259,3 +259,40 @@ docs/FONTES_OFICIAIS_DE_ESTUDO.md
 tracks/java-springboot/docs/FONTES_DE_ESTUDO_JAVA.md
 tracks/node-nestjs/docs/FONTES_DE_ESTUDO_NODE_NESTJS.md
 ```
+
+## 🌐 Site de apresentação
+
+Esta versão também inclui um site elegante para apresentar o roadmap como portfólio.
+
+O site fica em:
+
+```txt
+apps/roadmap-site/
+```
+
+Ele apresenta:
+
+- identidade visual Tavares Devv;
+- proposta do roadmap;
+- trilhas Java + Spring Boot e Node.js + NestJS;
+- níveis Júnior, Júnior+, Pleno e Sênior;
+- projetos principais;
+- foco em iniciantes;
+- fontes de estudo;
+- estrutura do repositório;
+- call to action para GitHub.
+
+Para rodar:
+
+```bash
+cd apps/roadmap-site
+npm install
+npm run dev
+```
+
+Ou pela raiz:
+
+```bash
+npm install
+npm run site:dev
+```

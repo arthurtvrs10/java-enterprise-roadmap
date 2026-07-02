@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --background: #050509;
+  --panel: #0a0a0f;
+  --muted: #a7a7b7;
+  --line: rgba(255, 255, 255, 0.1);
+  --violet: #7b5cff;
+  --blue: #3aa5ff;
+  --magenta: #ff4dda;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(123, 92, 255, 0.18), transparent 32%),
+    radial-gradient(circle at 78% 12%, rgba(58, 165, 255, 0.14), transparent 30%),
+    radial-gradient(circle at 50% 100%, rgba(255, 77, 218, 0.12), transparent 28%),
+    #050509;
+  color: #ffffff;
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+::selection {
+  background: rgba(123, 92, 255, 0.55);
+  color: white;
+}
+
+.container-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)),
+    rgba(10, 10, 15, 0.75);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(20px);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #ffffff, #c4b5ff 38%, #3aa5ff 66%, #ff4dda);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.soft-gradient-text {
+  background: linear-gradient(135deg, #7b5cff, #3aa5ff, #ff4dda);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(circle at center, black 0%, transparent 72%);
+}
+
+.noise {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.28;
+  background-image: radial-gradient(rgba(255,255,255,0.12) 0.7px, transparent 0.7px);
+  background-size: 18px 18px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 999px;
+  padding: 8px 14px;
+  color: #c4b5ff;
+  background: rgba(255, 255, 255, 0.035);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-kicker::before,
+.section-kicker::after {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #7b5cff, transparent);
+}
+
+.card-hover {
+  transition:
+    transform 220ms ease,
+    border-color 220ms ease,
+    background 220ms ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(123, 92, 255, 0.4);
+  background:
+    linear-gradient(180deg, rgba(123, 92, 255, 0.12), rgba(255, 255, 255, 0.03)),
+    rgba(10, 10, 15, 0.9);
+}
+
+@media (max-width: 768px) {
+  .container-shell {
+    width: min(100% - 24px, 1180px);
+  }
+}

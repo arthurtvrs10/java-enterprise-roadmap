@@ -13,3 +13,9 @@ reset:
 
 frontend:
 	cd apps/web-admin && npm install && npm run dev
+
+site:
+	cd apps/roadmap-site && npm install && npm run dev
+
+site-build:
+	cd apps/roadmap-site && npm install && npm run build
