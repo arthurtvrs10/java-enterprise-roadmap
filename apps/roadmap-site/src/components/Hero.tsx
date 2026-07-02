@@ -27,16 +27,16 @@ export function Hero() {
 
           <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href="#trilhas"
+              href="/desafios"
               className="rounded-full bg-brand-gradient px-6 py-3 text-sm font-semibold text-white shadow-glow transition hover:scale-[1.02]"
             >
-              Explorar roadmap
+              Ver desafios
             </a>
             <a
-              href="#github"
+              href="#trilhas"
               className="rounded-full border border-white/10 bg-white/[0.035] px-6 py-3 text-sm font-semibold text-white transition hover:border-violet/60"
             >
-              Ver estrutura
+              Explorar trilhas
             </a>
           </div>
         </div>
@@ -104,7 +104,7 @@ export function Hero() {
             <div className="mt-4 grid gap-4 md:grid-cols-4">
               {[
                 ["2", "Trilhas"],
-                ["40", "Projetos"],
+                ["40", "Desafios"],
                 ["24", "Semanas"],
                 ["100%", "Prático"]
               ].map(([value, label]) => (
