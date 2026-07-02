@@ -59,3 +59,26 @@ Cada projeto tem:
 - casos de borda
 - decisões técnicas
 - aprendizados
+
+
+## Ordem para quem está realmente começando do zero
+
+Se você sente que ainda não sabe nem por onde começar, faça nesta ordem:
+
+```txt
+1. docs/TRILHA_ZERO_ABSOLUTO.md
+2. docs/FONTES_OFICIAIS_DE_ESTUDO.md
+3. docs/COMO_LER_DOCUMENTACAO_OFICIAL.md
+4. docs/COMO_USAR_IA_SEM_COPIAR.md
+5. docs/ROTEIRO_EXECUCAO_DE_UM_PROJETO.md
+6. docs/PERGUNTAS_ANTES_DE_CODAR.md
+7. Escolha uma trilha:
+   - tracks/java-springboot
+   - tracks/node-nestjs
+8. Leia o PASSO_A_PASSO_01_CRM da trilha escolhida
+9. Só então comece o Projeto 01
+```
+
+Regra importante:
+
+> Não pule para Kafka, microsserviços ou SaaS antes de terminar CRM, Auth, Produtos e Pedidos.
